@@ -1,0 +1,22 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Build & cache artifacts
+dist/
+dist-ssr/
+*.log
+*.sqlite
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
