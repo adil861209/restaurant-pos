@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             BranchSeeder::class,
             UserSeeder::class,
             SettingSeeder::class,
+            DevASeeder::class,
         ]);
     }
 }

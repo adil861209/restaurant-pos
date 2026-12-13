@@ -27,4 +27,14 @@ class Ingredient extends Model
             'cost_per_unit' => 'decimal:4',
         ];
     }
+
+    public function unit(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    {
+        return $this->belongsTo(Unit::class);
+    }
+
+    public function recipes(): \Illuminate\Database\Eloquent\Relations\HasMany
+    {
+        return $this->hasMany(ProductRecipe::class);
+    }
 }

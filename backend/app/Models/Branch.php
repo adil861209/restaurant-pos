@@ -17,7 +17,15 @@ class Branch extends Model
         'phone',
         'operating_hours',
         'status',
+        'auto_inventory_enabled',
     ];
+
+    protected function casts(): array
+    {
+        return [
+            'auto_inventory_enabled' => 'boolean',
+        ];
+    }
 
     public function users(): HasMany
     {

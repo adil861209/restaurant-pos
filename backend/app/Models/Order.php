@@ -14,6 +14,7 @@ class Order extends Model
         'branch_id',
         'order_number',
         'order_type',
+        'table_number',
         'subtotal',
         'tax_amount',
         'discount_amount',
@@ -23,7 +24,13 @@ class Order extends Model
         'payment_method',
         'received_cash',
         'status',
+        'notes',
     ];
+
+    public function items(): \Illuminate\Database\Eloquent\Relations\HasMany
+    {
+        return $this->hasMany(OrderItem::class);
+    }
 
     protected function casts(): array
     {
